@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hola</title>
+
+  <style>
+    body{
+      margin:0;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:#202020;
+      font-family:Arial;
+      color:white;
+    }
+
+    .caja{
+      background:#303030;
+      padding:30px;
+      border-radius:20px;
+      text-align:center;
+      box-shadow:0 0 20px rgba(0,0,0,0.5);
+    }
+
+    button{
+      padding:10px 20px;
+      border:none;
+      border-radius:10px;
+      background:#4caf50;
+      color:white;
+      font-size:18px;
+      cursor:pointer;
+    }
+
+    button:hover{
+      background:#45a049;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="caja">
+    <h1>Hola Jano 😄</h1>
+    <p>Esto es HTML.</p>
+
+    <button onclick="saludo()">
+      Tocar
+    </button>
+  </div>
+
+  <script>
+    function saludo(){
+      alert("¡Hola!");
+    }
+  </script>
+
+</body>
+</html>
